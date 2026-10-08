@@ -1,0 +1,11 @@
+**[Home](Home)** · [Français](Accueil)
+
+- [Hardware and wiring](Hardware-and-Wiring)
+- [Getting started](Getting-Started)
+- [Web app](Web-App)
+- [API integration guide](API-Integration-Guide)
+- [Supported badges](Supported-Badges)
+- [Configuration](Configuration)
+- [Updates and maintenance](Updates-and-Maintenance)
+- [Troubleshooting](Troubleshooting)
+- [Development](Development)
